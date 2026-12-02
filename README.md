@@ -1,6 +1,8 @@
 # Tiny Checkers Engine v5
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/suweibaotang/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/suweibaotang/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 An English draughts engine in at most 4 KB of Python, written for
 [make.fun](https://make.fun)'s "The strongest checkers engine in 4 KB
@@ -57,3 +59,5 @@ This round rebuilds the engine from scratch to fix exactly that:
   round-2 entry and 67.0%, undefeated, against a self-built depth-7
   baseline proxy (50 games each). No fresh matches were run this
   round, by instruction.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=st0fs91j&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
